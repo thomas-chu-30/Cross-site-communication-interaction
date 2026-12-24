@@ -1,0 +1,25 @@
+{
+  "name": "cross-site-communication-interaction",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Interactive lab demonstrating seamless cross-window and cross-site DOM transfer using Screen-Space Projection, BroadcastChannel, postMessage/MessageChannel, WebSocket Relay, and HTML5 Drag & Drop.",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:site-a": "VITE_SITE_ID=site-a VITE_SITE_NAME=\"Portal Alpha (Site A)\" VITE_PAIR_ORIGIN=http://localhost:5174 vite --port 5173 --strictPort",
+    "dev:site-b": "VITE_SITE_ID=site-b VITE_SITE_NAME=\"Portal Beta (Site B)\" VITE_PAIR_ORIGIN=http://localhost:5173 vite --port 5174 --strictPort",
+    "dev:relay": "node server/relay.mjs",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0",
+    "vitest": "^3.0.5"
+  }
+}

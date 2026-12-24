@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cross-Site DOM Portal Lab</title>
+  </head>
+  <body>
+    <div id="app">
+      <!-- Top Control Bar -->
+      <header id="toolbar" class="toolbar"></header>
+
+      <!-- Main Screen-Space Stage -->
+      <main id="stage" class="stage" aria-label="Cross-window DOM portal stage">
+        <div id="grid-layer" class="grid-layer" aria-hidden="true"></div>
+        <div id="portal-effects" class="portal-effects" aria-hidden="true"></div>
+        <div id="peer-cursors" class="peer-cursors" aria-hidden="true"></div>
+        <div id="cards-layer" class="cards-layer"></div>
+        <div id="drop-overlay" class="drop-overlay" hidden>
+          <div class="drop-overlay-box">
+            <span class="drop-icon">⬡</span>
+            <strong>放開以接收跨分頁 DOM 元件</strong>
+            <span>HTML5 DataTransfer Cross-Tab Drop</span>
+          </div>
+        </div>
+      </main>
+
+      <!-- Collapsible Technical Inspector HUD -->
+      <aside id="hud" class="hud" aria-label="Technical inspector"></aside>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
