@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/banner.jpg" alt="Cross-Site DOM Portal Lab Banner" width="100%" />
+</p>
+
 # Cross-Site DOM Portal Lab
 
 **Language:** [English](#english) | [繁體中文](#繁體中文)
